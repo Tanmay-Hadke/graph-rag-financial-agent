@@ -1,0 +1,7 @@
+transaction_id,customer_id,customer_name,merchant_name,amount,dispute_date,dispute_reason,customer_narrative
+TXN-1001,CUST-4402,Alice Smith,Merchant X,550.00,2026-08-12,Unrecognized Charge,I noticed an unauthorized charge of 550 dollars from Merchant X on my statement on August 12. I did not make this purchase and still have my physical card.
+TXN-1002,CUST-9118,Bob Jones,Merchant X,1200.00,2026-09-05,Item Not Received,Purchased a high-end laptop from Merchant X for 1200 dollars in early September. The tracking number provided is invalid and the merchant has stopped responding to my emails.
+TXN-1003,CUST-4402,Alice Smith,Merchant X,45.00,2026-07-22,Incorrect Amount,Charged 45 dollars instead of the 15 dollars listed on the receipt at Merchant X. Attempted to resolve with cashier but they refused a refund.
+TXN-1004,CUST-2291,Carlos Mendez,Merchant Y,650.00,2026-08-20,Fraudulent Activity,My card was compromised and used at Merchant Y for a 650 dollar purchase. I am freezing my account and disputing this immediately.
+TXN-1005,CUST-8831,Diana Prince,Merchant X,750.00,2026-04-15,Unrecognized Charge,There is a 750 dollar transaction from Merchant X on April 15 that I do not remember making. Please look into this fraudulent activity.
+TXN-1006,CUST-0544,Evan Wright,Merchant Z,150.00,2026-09-18,Subscription Canceled,I canceled my monthly membership with Merchant Z in August but they still billed me 150 dollars for September.

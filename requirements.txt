@@ -1,0 +1,11 @@
+langchain>=0.2.0
+langchain-groq>=0.1.0
+langchain-google-genai>=1.0.0
+crewai>=1.15.0
+langgraph>=0.2.0
+neo4j>=5.20.0
+supabase>=2.7.0
+mlflow>=2.15.0
+sentence-transformers>=3.0.0
+python-dotenv>=1.0.1
+litellm>=1.0.0
